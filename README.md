@@ -30,6 +30,7 @@
 - [金融伦理](courses/金融伦理/)
 - [金融体系](courses/金融体系/)
 - [金融前沿](courses/金融前沿/)
+- [金融数据与分析 (Finance Data & Analysis)](courses/金融数据与分析/)
 - [领导与领导力](courses/领导与领导力/)
 - [高数 1](courses/高数1/)
 - [高数 2（原高数 3）](courses/高数2/)
